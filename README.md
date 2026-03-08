@@ -23,8 +23,6 @@ Generalista 3D y desarrollador de software con experiencia creando recursos 3D, 
 - 🎮 Experiencia en **Unreal Engine**, **Unity** y **Godot**
 - 🖌️ Especialista en **modelado**, **texturizado PBR** y **render fotorrealista**
 - 💻 Estudiando **Desarrollo de Software** en SENATI
-- 🌍 Basado en Perú
-
 ---
 
 ### 🛠️ Tech Stack
