@@ -1,4 +1,3 @@
-# criismoraD-
 <div align="center">
 
 # Hey, I'm Christian Mora 👋
@@ -59,15 +58,6 @@ Generalista 3D y desarrollador de software con experiencia creando recursos 3D, 
 ![Arnold](https://img.shields.io/badge/Arnold-0696D7?style=flat-square&logo=autodesk&logoColor=white)
 
 ---
-
-### 📊 GitHub Stats
-
-<div align="center">
-
-<img src="https://github-readme-stats.vercel.app/api?username=criismoraD&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0a0a0b&title_color=818cf8&icon_color=6366f1&text_color=8e8ea0" width="49%" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=criismoraD&layout=compact&theme=tokyonight&hide_border=true&bg_color=0a0a0b&title_color=818cf8&text_color=8e8ea0" width="49%" />
-
-</div>
 
 ---
 
